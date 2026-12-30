@@ -109,9 +109,9 @@ export function SignIn() {
       <div style={{ background: 'var(--color-accent-900)', color: 'var(--color-bg)', padding: '56px 56px 40px', display: 'flex', flexDirection: 'column', gap: 32 }}>
         <AroWordmark inverse size={26} />
         <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 20, maxWidth: 460 }}>
-          <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 800, fontSize: 38, lineHeight: 1.05, letterSpacing: '-0.025em', textWrap: 'pretty' }}>
+          <h1 style={{ margin: 0, color: 'inherit', fontFamily: 'var(--font-heading)', fontWeight: 800, fontSize: 38, lineHeight: 1.05, letterSpacing: '-0.025em', textWrap: 'pretty' }}>
             Own the ARO process, end to end.
-          </div>
+          </h1>
           <div style={{ fontSize: 14, lineHeight: 1.55, opacity: 0.82, textWrap: 'pretty' }}>
             Built for the group reporting teams who prepare asset retirement obligations — extract intake,
             measurement, roll-forward, disclosure note and postings in one file.
